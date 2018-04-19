@@ -1,11 +1,20 @@
-<!DOCTYPE html>
-<html>
-  <head>
+
+`<!DOCTYPE html>`
+
+`<html>`
+
+  `<head>`
+
     <meta charset="UTF-8">
     <title>React App</title>
-  </head>
-  <body>
+
+  `</head>`
+
+  `<body>`
+
     <div id="root"></div>
     <script type="text/javascript" src="bundle.js"></script>
-  </body>
-</html>
+
+  `</body>`
+
+`</html>`
